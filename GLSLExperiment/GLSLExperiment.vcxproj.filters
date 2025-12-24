@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="basicGeometry">
+      <UniqueIdentifier>{6d577c4e-1283-4d61-90b4-e8dac23a7642}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\pipline">
+      <UniqueIdentifier>{f70ec82a-e837-45d6-9ff5-b183faca42ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\shader">
+      <UniqueIdentifier>{3dfe1345-d30a-4929-b3fc-2d317e2e9068}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\allObject">
+      <UniqueIdentifier>{509d0c46-5236-4a8d-b6ad-8a6c13b2b7a8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="cube.cpp">
+      <Filter>basicGeometry</Filter>
+    </ClCompile>
+    <ClCompile Include="triPrism.cpp">
+      <Filter>basicGeometry</Filter>
+    </ClCompile>
+    <ClCompile Include="GrphicsArr.cpp">
+      <Filter>Resource Files\pipline</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>Resource Files\pipline</Filter>
+    </ClCompile>
+    <ClCompile Include="Object.cpp">
+      <Filter>Resource Files\pipline</Filter>
+    </ClCompile>
+    <ClCompile Include="Table.cpp">
+      <Filter>Resource Files\allObject</Filter>
+    </ClCompile>
+    <ClCompile Include="InitShader.cpp">
+      <Filter>Resource Files\pipline</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="mat.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="vec.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Angel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CheckError.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="graphicsElements.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="fshader1.glsl">
+      <Filter>Resource Files\shader</Filter>
+    </None>
+    <None Include="vshader1.glsl">
+      <Filter>Resource Files\shader</Filter>
+    </None>
+  </ItemGroup>
+</Project>

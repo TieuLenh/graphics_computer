@@ -1,0 +1,17 @@
+﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  main.cpp
+D:\hieuk\IT_Application\Projects\transfrom_GL\GLSLExperiment\graphicsElements.h(239,38): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+  (compiling source file 'main.cpp')
+  
+D:\hieuk\IT_Application\Projects\transfrom_GL\GLSLExperiment\graphicsElements.h(240,33): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+  (compiling source file 'main.cpp')
+  
+  Mesh.cpp
+D:\hieuk\IT_Application\Projects\transfrom_GL\GLSLExperiment\graphicsElements.h(239,38): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+  (compiling source file 'Mesh.cpp')
+  
+D:\hieuk\IT_Application\Projects\transfrom_GL\GLSLExperiment\graphicsElements.h(240,33): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+  (compiling source file 'Mesh.cpp')
+  
+  Generating Code...
+  GLSLExperiment.vcxproj -> D:\hieuk\IT_Application\Projects\transfrom_GL\Debug\GLSLExperiment.exe
